@@ -1,0 +1,11 @@
+{
+  "name": "kingston-college-festober",
+  "version": "1.0.0",
+  "description": "Kingston College - FESTOBER Complete College Festival Management Platform",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  }
+}
